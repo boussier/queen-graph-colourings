@@ -1,0 +1,16 @@
+name = "queens"
+version = "0.1.0"
+defaultTargets = ["Queens"]
+
+# Mathlib, the mathematical library of Lean. Only the proofs of steps 4, 5, 6,
+# 10 and 11 use it.
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+# One folder per step. Every .lean file of these folders is compiled.
+[[lean_lib]]
+name = "Queens"
+roots = ["Step0_Definitions", "Step1_Board27", "Step2_Admissible", "Step3_Even", "Step4_Odd", "Step5_Bands", "Step6_Six", "Step7_Classical", "Step8_SmallOrders", "Step9_Assembly", "Step10_Twelve", "Step11_Main"]
+globs = ["Step0_Definitions.+", "Step1_Board27.+", "Step2_Admissible.+", "Step3_Even.+", "Step4_Odd.+", "Step5_Bands.+", "Step6_Six.+", "Step7_Classical.+", "Step8_SmallOrders.+", "Step9_Assembly.+", "Step10_Twelve.+", "Step11_Main.+"]

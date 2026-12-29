@@ -1,0 +1,13 @@
+# Lean: compiled files and Mathlib; `lake build` rebuilds them
+.lake/
+
+# Compiled checker
+/verify
+colourings/verify
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
